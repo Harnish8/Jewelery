@@ -29,6 +29,7 @@ export default function Navbar() {
     { href: "/", label: "Home" },
     { href: "/services", label: "Services" },
     { href: "/about", label: "About Us" },
+    { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact" },
   ];
 
@@ -40,11 +41,10 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`sticky top-0 z-50 w-full bg-[#1B4341]/98 backdrop-blur-md border-b border-white/10 px-4 flex items-center justify-between transition-all ${
-          scrolled
-            ? "py-2 shadow-md min-h-[72px]"
-            : "py-2 sm:py-2 shadow-sm min-h-[80px] sm:min-h-[88px]"
-        }`}
+        className={`sticky top-0 z-50 w-full bg-[#1B4341]/98 backdrop-blur-md border-b border-white/10 px-4 flex items-center justify-between transition-all ${scrolled
+          ? "py-2 shadow-md min-h-[72px]"
+          : "py-2 sm:py-2 shadow-sm min-h-[80px] sm:min-h-[88px]"
+          }`}
       >
         {/* Mobile hamburger */}
         <button
@@ -54,19 +54,16 @@ export default function Navbar() {
           id="mobile-menu-toggle"
         >
           <span
-            className={`block w-5 h-[2px] bg-white rounded-full transition-all duration-300 ${
-              mobileOpen ? "rotate-45 translate-y-[3px]" : ""
-            }`}
+            className={`block w-5 h-[2px] bg-white rounded-full transition-all duration-300 ${mobileOpen ? "rotate-45 translate-y-[3px]" : ""
+              }`}
           />
           <span
-            className={`block w-5 h-[2px] bg-white rounded-full transition-all duration-300 mt-[4px] ${
-              mobileOpen ? "opacity-0" : ""
-            }`}
+            className={`block w-5 h-[2px] bg-white rounded-full transition-all duration-300 mt-[4px] ${mobileOpen ? "opacity-0" : ""
+              }`}
           />
           <span
-            className={`block w-5 h-[2px] bg-white rounded-full transition-all duration-300 mt-[4px] ${
-              mobileOpen ? "-rotate-45 -translate-y-[9px]" : ""
-            }`}
+            className={`block w-5 h-[2px] bg-white rounded-full transition-all duration-300 mt-[4px] ${mobileOpen ? "-rotate-45 -translate-y-[9px]" : ""
+              }`}
           />
         </button>
 
@@ -111,11 +108,10 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className={`py-1 transition-colors ${
-                isActive(link.href)
-                  ? "text-white font-extrabold border-b-2 border-amber-200"
-                  : "hover:text-white"
-              }`}
+              className={`py-1 transition-colors ${isActive(link.href)
+                ? "text-white font-extrabold border-b-2 border-amber-200"
+                : "hover:text-white"
+                }`}
             >
               {link.label}
             </Link>
@@ -145,19 +141,17 @@ export default function Navbar() {
 
       {/* Mobile Menu Overlay */}
       <div
-        className={`fixed inset-0 z-40 bg-black/40 backdrop-blur-sm transition-opacity duration-300 md:hidden ${
-          mobileOpen
-            ? "opacity-100 pointer-events-auto"
-            : "opacity-0 pointer-events-none"
-        }`}
+        className={`fixed inset-0 z-40 bg-black/40 backdrop-blur-sm transition-opacity duration-300 md:hidden ${mobileOpen
+          ? "opacity-100 pointer-events-auto"
+          : "opacity-0 pointer-events-none"
+          }`}
         onClick={() => setMobileOpen(false)}
       />
 
       {/* Mobile Menu Drawer */}
       <div
-        className={`fixed top-0 left-0 z-50 h-full w-[280px] bg-[#FBF8F3] shadow-2xl transform transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] md:hidden ${
-          mobileOpen ? "translate-x-0" : "-translate-x-full"
-        }`}
+        className={`fixed top-0 left-0 z-50 h-full w-[280px] bg-[#FBF8F3] shadow-2xl transform transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] md:hidden ${mobileOpen ? "translate-x-0" : "-translate-x-full"
+          }`}
       >
         {/* Drawer Header */}
         <div className="flex items-center justify-between px-2 py-4 border-b bg-[#1B4341] border-[#EADFC9]">
@@ -207,17 +201,15 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className={`flex items-center gap-3 px-4 py-3.5 rounded-xl text-sm font-semibold tracking-wide transition-all duration-200 ${
-                isActive(link.href)
-                  ? "bg-[#1B4341] text-white shadow-md"
-                  : "text-[#333] hover:bg-[#EADFC9]/40 hover:text-[#1B4341]"
-              }`}
+              className={`flex items-center gap-3 px-4 py-3.5 rounded-xl text-sm font-semibold tracking-wide transition-all duration-200 ${isActive(link.href)
+                ? "bg-[#1B4341] text-white shadow-md"
+                : "text-[#333] hover:bg-[#EADFC9]/40 hover:text-[#1B4341]"
+                }`}
               style={{ animationDelay: `${idx * 50}ms` }}
             >
               <span
-                className={`w-1.5 h-1.5 rounded-full ${
-                  isActive(link.href) ? "bg-white" : "bg-[#1B4341]/30"
-                }`}
+                className={`w-1.5 h-1.5 rounded-full ${isActive(link.href) ? "bg-white" : "bg-[#1B4341]/30"
+                  }`}
               />
               {link.label}
             </Link>

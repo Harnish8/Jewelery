@@ -49,6 +49,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${cormorant.variable} ${cinzel.variable} ${plusJakarta.variable} ${montserrat.variable} h-full antialiased scroll-smooth`}
     >
       <head>
