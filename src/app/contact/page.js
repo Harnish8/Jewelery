@@ -2,6 +2,7 @@ import ContactHero from "@/components/sections/contact/ContactHero";
 import ContactInfoCards from "@/components/sections/contact/ContactInfoCards";
 import ContactSplit from "@/components/sections/contact/ContactSplit";
 import FaqAccordion from "@/components/sections/contact/FaqAccordion";
+import { ogMeta } from "@/lib/seo";
 
 export const metadata = {
   title: "Contact GR Jewellers | Jewellery Experts in Anand, Gujarat",
@@ -9,6 +10,12 @@ export const metadata = {
   alternates: {
     canonical: "/contact",
   },
+  ...ogMeta({
+    title: "Contact GR Jewellers | Jewellery Experts in Anand",
+    description:
+      "Speak with our experts or visit our Anand showroom for custom jewellery, wedding designs, diamonds and gemstones.",
+    path: "/contact",
+  }),
 };
 
 export default function ContactPage() {

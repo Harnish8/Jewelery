@@ -5,6 +5,7 @@ import OurValues from "@/components/sections/about/OurValues";
 import OurProcess from "@/components/sections/about/OurProcess";
 import Ateliers from "@/components/sections/about/Ateliers";
 import AboutCta from "@/components/sections/about/AboutCta";
+import { ogMeta } from "@/lib/seo";
 
 export const metadata = {
   title: "About GR Jewellers | Heritage Jewellery Experts in Anand",
@@ -13,6 +14,12 @@ export const metadata = {
   alternates: {
     canonical: "/about",
   },
+  ...ogMeta({
+    title: "About GR Jewellers | Heritage Jewellery Experts in Anand",
+    description:
+      "Generations of craftsmanship, trusted expertise and personalised jewellery design in Anand.",
+    path: "/about",
+  }),
 };
 
 export default function AboutPage() {

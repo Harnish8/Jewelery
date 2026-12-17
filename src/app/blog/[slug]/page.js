@@ -10,6 +10,7 @@ import {
   SectionBgTransition,
   TextSplitReveal,
 } from "@/components/LuxuryEffects";
+import { ogMeta, DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -25,14 +26,15 @@ export async function generateMetadata({ params }) {
   return {
     title: `${post.title} | GR Jewellers Anand`,
     description: post.excerpt,
-    alternates: { canonical: `/blog/${post.id}` },
-    openGraph: {
+    alternates: { canonical: `/${post.id}` },
+    ...ogMeta({
       title: post.title,
       description: post.excerpt,
+      path: `/${post.id}`,
+      image: post.ogImage || DEFAULT_OG_IMAGE,
       type: "article",
       publishedTime: post.date,
-      images: [post.image],
-    },
+    }),
   };
 }
 

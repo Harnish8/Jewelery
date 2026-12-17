@@ -9,6 +9,7 @@ import Script from "next/script";
 import Footer from "@/components/Footer";
 import "./globals.css";
 import WhatsAppWidget from "@/components/WhatsAppWidget";
+import { ogMeta } from "@/lib/seo";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-serif",
@@ -35,6 +36,16 @@ const montserrat = Montserrat({
   weight: ["300", "400", "500", "600"],
 });
 
+// export const metadata = {
+//   metadataBase: new URL("https://grjewellers.co.in"),
+//   title: "GR Jewellers | Custom & Personalised Jewellery in Anand",
+//   description:
+//     "Discover custom and personalised heritage jewellery at GR Jewellers in Anand. Explore diamond, gold, silver and gemstone jewellery crafted with care.",
+//   alternates: {
+//     canonical: "/",
+//   },
+// };
+
 export const metadata = {
   metadataBase: new URL("https://grjewellers.co.in"),
   title: "GR Jewellers | Custom & Personalised Jewellery in Anand",
@@ -43,6 +54,12 @@ export const metadata = {
   alternates: {
     canonical: "/",
   },
+  ...ogMeta({
+    title: "GR Jewellers | Custom & Personalised Jewellery in Anand",
+    description:
+      "Custom diamond, gold, silver and gemstone jewellery crafted with care at our showroom in Anand, Gujarat.",
+    path: "/",
+  }),
 };
 
 export default function RootLayout({ children }) {

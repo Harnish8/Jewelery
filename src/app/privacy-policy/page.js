@@ -1,6 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { RevealOnScroll, TextSplitReveal } from "@/components/LuxuryEffects";
+import { ogMeta } from "@/lib/seo";
+
 
 export const metadata = {
   title: "Privacy Policy | GR Jewellers Anand",
@@ -8,6 +10,12 @@ export const metadata = {
   alternates: {
     canonical: "/privacy-policy",
   },
+  ...ogMeta({
+    title: "Privacy Policy | GR Jewellers Anand",
+    description:
+      "How GR Jewellers collects, uses and protects your personal information.",
+    path: "/privacy-policy",
+  }),
 };
 
 const sections = [

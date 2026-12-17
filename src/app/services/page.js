@@ -4,6 +4,7 @@ import WhyChooseUs from "@/components/sections/services/WhyChooseUs";
 import ServiceProcess from "@/components/sections/services/ServiceProcess";
 import GemstoneCollection from "@/components/sections/services/GemstoneCollection";
 import LabGrownDiamonds from "@/components/sections/services/LabGrownDiamonds";
+import { ogMeta } from "@/lib/seo";
 
 export const metadata = {
   title: "Custom & Bespoke Jewellery Services | GR Jewellers Anand",
@@ -12,6 +13,12 @@ export const metadata = {
   alternates: {
     canonical: "/services",
   },
+  ...ogMeta({
+    title: "Custom & Bespoke Jewellery Services | GR Jewellers Anand",
+    description:
+      "Bespoke jewellery, custom rings and wedding jewellery in Anand. Personalised gold, diamond and gemstone designs.",
+    path: "/services",
+  }),
 };
 
 export default function ServicesPage() {

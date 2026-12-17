@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { RevealOnScroll, TextSplitReveal } from "@/components/LuxuryEffects";
+import { ogMeta } from "@/lib/seo";
 
 export const metadata = {
   title: "Terms & Conditions | GR Jewellers Anand",
@@ -8,6 +9,12 @@ export const metadata = {
   alternates: {
     canonical: "/termsconditions",
   },
+  ...ogMeta({
+    title: "Terms & Conditions | GR Jewellers Anand",
+    description:
+      "Our policies on custom jewellery, website use, pricing and terms of service.",
+    path: "/termsconditions",
+  }),
 };
 
 const sections = [

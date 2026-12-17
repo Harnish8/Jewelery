@@ -7,6 +7,7 @@ import {
     SectionBgTransition,
     TextSplitReveal,
 } from "@/components/LuxuryEffects";
+import { ogMeta } from "@/lib/seo";
 
 export const metadata = {
     title: "Jewellery Blog | Diamond, Gold & Gemstone Guides | GR Jewellers Anand",
@@ -15,6 +16,13 @@ export const metadata = {
     alternates: {
         canonical: "/blog",
     },
+    ...ogMeta({
+        title: "Jewellery Blog | GR Jewellers Anand",
+        description:
+            "Expert guides on diamonds, gold purity, gemstones, custom rings and jewellery care.",
+        path: "/blog",
+    }),
+
 };
 
 const blogJsonLd = {
