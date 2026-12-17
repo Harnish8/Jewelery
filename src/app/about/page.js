@@ -19,6 +19,7 @@ export const metadata = {
     description:
       "Generations of craftsmanship, trusted expertise and personalised jewellery design in Anand.",
     path: "/about",
+    image: "/og-image.png",
   }),
 };
 

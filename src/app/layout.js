@@ -59,6 +59,7 @@ export const metadata = {
     description:
       "Custom diamond, gold, silver and gemstone jewellery crafted with care at our showroom in Anand, Gujarat.",
     path: "/",
+    image: "/og-image.png",
   }),
 };
 

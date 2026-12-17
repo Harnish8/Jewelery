@@ -15,6 +15,7 @@ export const metadata = {
     description:
       "Speak with our experts or visit our Anand showroom for custom jewellery, wedding designs, diamonds and gemstones.",
     path: "/contact",
+    image: "/og-image.png",
   }),
 };
 
